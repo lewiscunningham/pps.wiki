@@ -1,5 +1,7 @@
 Welcome to the pps wiki!
 
+PPS is a PL/SQL compiler. PL/SQL scripts are the input and Java class files are the output. PL/SQL can call other PL/SQL procedures and functions (as long as those procedures and functions have also been compiled with PPS).
+
 Completed code:
 
 - DECLARE/BEGIN/END
