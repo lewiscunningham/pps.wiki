@@ -2,15 +2,15 @@ Welcome to the pps wiki!
 
 Completed code:
 
-DECLARE/BEGIN/END
-CREATE [PROCEDURE/FUNCTION]
-Variable declarations
-Parameter Declarations
-Processing of All NUMBERS (NUMBER, BINARY_*, PLS_INTEGER, etc)
-Processing of All CHAR types (CHAR, VARCHAR2, CLOB)
-IF/ELSEIF/ELSE/END
-Function/Procedure calls with 0, 1 or more parameters
-Parameter Modes
+- DECLARE/BEGIN/END
+- CREATE [PROCEDURE/FUNCTION]
+- Variable declarations
+- Parameter Declarations
+- Processing of All NUMBERS (NUMBER, BINARY_*, PLS_INTEGER, etc)
+- Processing of All CHAR types (CHAR, VARCHAR2, CLOB)
+- IF/ELSEIF/ELSE/END
+- Function/Procedure calls with 0, 1 or more parameters
+- Parameter Modes
 Labels are ignored
 Single and multiline Comments
 LOOP and WHILE LOOP
