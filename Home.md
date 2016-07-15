@@ -11,11 +11,11 @@ Completed code:
 - IF/ELSEIF/ELSE/END
 - Function/Procedure calls with 0, 1 or more parameters
 - Parameter Modes
-Labels are ignored
-Single and multiline Comments
-LOOP and WHILE LOOP
-DBMS_OUTPUT
-Assignment
-Return values
-Literal Strings and Numbers
+- Labels are ignored
+- Single and multiline Comments
+- LOOP and WHILE LOOP
+- DBMS_OUTPUT
+- Assignment
+- Return values
+- Literal Strings and Numbers
 
